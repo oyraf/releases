@@ -2,6 +2,8 @@
 
 # Oyraf
 
+[English README](README.en.md)
+
 **Oyunlarını tek bir kitaplıkta topla, sıradaki oyununu seç ve kaldığın yerden devam et.**
 
 [![Son sürüm](https://img.shields.io/github/v/release/oyraf/releases?label=Son%20s%C3%BCr%C3%BCm&color=bf713a)](https://github.com/oyraf/releases/releases/latest)
@@ -17,6 +19,8 @@
 *Varsayılan Cam arayüzü ve Codx renkleriyle örnek bir oyun kitaplığı.*
 
 Oyraf, oyun koleksiyonunu bilgisayarında düzenleyen ücretsiz bir masaüstü uygulaması. Farklı mağazalardaki oyunları, harici disklerdeki kurulumları ve elle eklediğin kayıtları bir arada görebilirsin. Kitaplığın, notların ve oynama geçmişin yerel veritabanında tutulur.
+
+**Arayüz dilleri:** Türkçe ve İngilizce. İngilizceye geçmek için **Ayarlar → Genel → Dil → English** yolunu izle. Bazı yasal metinler, sürüm notları ve sistem bildirimleri Türkçe görünebilir.
 
 ## Kitaplık
 
